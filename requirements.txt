@@ -1,0 +1,2 @@
+# Flask is required for the web application
+flask
